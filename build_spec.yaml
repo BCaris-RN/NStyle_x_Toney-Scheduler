@@ -1,0 +1,11 @@
+﻿app_name: NStyle by Toney
+package_name: nstyle_by_toney
+entrypoint: lib/main.dart
+platforms:
+  - windows
+  - android
+  - ios
+  - macos
+  - linux
+  - web
+notes: Local-first salon scheduler with admin and client modes.
