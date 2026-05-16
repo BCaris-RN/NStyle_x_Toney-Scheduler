@@ -1,26 +1,5 @@
-# NStyle by Toney Scheduler (Flutter)
-
-NStyle by Toney Scheduler is a Flutter application intended to support salon scheduling workflows (appointments, calendar views, services, and client/staff management) with a Windows-first developer experience and clean, repeatable builds.
 
 This README focuses on getting a known-good local build and run on Windows, plus guardrails for deterministic development.
-
----
-
-## Quickstart (Windows)
-
-### Prerequisites
-
-- Windows ten or Windows eleven
-- Git
-- Flutter SDK installed and on PATH
-- Visual Studio (Desktop development with C++) for Windows builds
-
-Verify your toolchain:
-
-```powershell
-cd "G:\nstyle_by_toney"
-flutter doctor -v
-
 Current Review May 16, 2027
 
 Current Build Status, uncompleted tasks, upcoming build plan
@@ -46,3 +25,29 @@ What it is not yet: it is not connected to Firebase, not connected to Google Cal
 My read: this is a strong early MVP foundation for a salon scheduler. It already has the correct separation point for future backend migration because the UI depends on a SchedulingRepository interface rather than directly hardcoding storage everywhere. That is the best architectural decision in the repo. The next serious upgrade should be Firebase/Auth/Firestore or Supabase, then conflict-safe booking, admin authentication, client identity, staff/service mapping, and calendar/payment integrations.
 
 Bottom line: this repo is a local-first Flutter MVP for NStyle by Toney salon scheduling, with admin scheduling controls, client self-booking, local persistence, basic slot generation, and a clean repository seam for future cloud migration. It is not finished SaaS yet, but the skeleton is pointed in the right direction.
+
+# NStyle by Toney Scheduler (Flutter)
+
+NStyle by Toney Scheduler is a Flutter application intended to support salon scheduling workflows (appointments, calendar views, services, and client/staff management) with a Windows-first developer experience and clean, repeatable builds.
+
+
+---
+
+## Quickstart (Windows)
+
+### Prerequisites
+
+- Windows ten or Windows eleven
+- Git
+- Flutter SDK installed and on PATH
+- Visual Studio (Desktop development with C++) for Windows builds
+
+Verify your toolchain:
+
+```powershell
+cd "G:\nstyle_by_toney"
+flutter doctor -v
+
+----------------------------------------------------------
+
+
